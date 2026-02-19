@@ -1,0 +1,19 @@
+# Build artifacts
+out
+*.o
+*.obj
+
+# Assembly-related files
+*.asm~
+*.asm.bak
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# System files
+Thumbs.db
